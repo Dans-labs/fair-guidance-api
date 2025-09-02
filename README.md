@@ -6,14 +6,13 @@ Provides a RESTful API to manage FAIR-related guidance metadata from a PostgreSQ
 ---
 
 ## **Features**
-- ✅ FastAPI backend with fully generated OpenAPI schema
+- ✅ FastAPI backend with OpenAPI schema
 - ✅ Uses Dynaconf for configuration and secret management
 - ✅ PostgreSQL database with SQLAlchemy ORM
 - ✅ Alembic for migrations
 - ✅ Modular routers, schemas, and CRUD layers
 - ✅ Docker + Docker Compose support
 - ✅ Poetry for dependency management
-- ✅ Unit testing with Pytest and Httpx
 
 ---
 
@@ -95,21 +94,10 @@ FastAPI automatically generates OpenAPI docs:
 - **ReDoc:** [http://localhost:8000/redoc](http://localhost:8000/redoc)
 - **OpenAPI Spec:** [http://localhost:8000/openapi.yaml](http://localhost:8000/openapi.yaml)
 
----
-
-## **6. Running Tests**
-```bash
-poetry run pytest -v
-```
-
-Or via Docker:
-```bash
-docker compose run --rm api pytest -v
-```
 
 ---
 
-## **7. Project Structure**
+## **6. Project Structure**
 ```
 cat_fair/
 ├── app/
@@ -130,7 +118,7 @@ cat_fair/
 
 ---
 
-## **8. Useful Commands**
+## **7. Useful Commands**
 
 ### Create a new Alembic migration:
 ```bash
@@ -149,6 +137,3 @@ poetry run alembic downgrade -1
 
 ---
 
-## **9. License**
-MIT License.  
-© 2025 — FAIR Guidance API Team
