@@ -1,4 +1,4 @@
-# cat_fair
+# FAIR Guidance API
 
 FAIR Guidance API built with **FastAPI**, **Poetry**, **Dynaconf**, **SQLAlchemy**, and **Alembic**.  
 Provides a RESTful API to manage FAIR-related guidance metadata from a PostgreSQL backend.
