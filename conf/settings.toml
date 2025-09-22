@@ -1,0 +1,19 @@
+[default]
+debug = false
+project_name = "FAIR Guidance API"
+#database_url = "postgresql+psycopg2://postgres:postgres@localhost:5432/cat_fair"
+database_url = "postgresql+psycopg2://gda:2004asinnuriahK12Amal10@localhost:5466/cat_fair"
+openapi_url = "/openapi.yaml"
+docs_url = "/docs"
+redoc_url = "/redoc"
+cors_origins = ["*"]
+
+log_file = "@format {env[BASE_DIR]}/logs/gda.log"
+log_format = "%(asctime)s %(levelname)s %(name)s %(threadName)s : %(message)s"
+log_level = 10
+
+saved_tsv_dir = "@format {env[BASE_DIR]}/resources/data"
+
+es_ostrails_mappings = "@format {env[BASE_DIR]}/resources/mappings/ostrails.json"
+es_index_name = "ostrails"
+

@@ -1,25 +1,22 @@
-
-[tool.poetry]
+[project]
 name = "fair-guidance-api"
-version = "0.1.0"
-description = "FAIR Guidance API"
-authors = ["wilkos-dans <wilko.steinhoff@dans.knaw.nl>"]
+version = "0.1.7-dev"
+description = "Guidance API is a high-performance FastAPI service for accessing and managing guidance data from CAT. It lets you quickly retrieve parameters and tags (with the tool tag applied automatically), list guidance elements with flexible tag-based filters, and fetch detailed information for a specific element by its ID. Designed for speed, clarity, and easy integration."
+authors = ["wilkos-dans <wilko.steinhoff@dans.knaw.nl>", "Daan Janssen <daan.janssen@dans.knaw.nl>", "Eko Indarto <eko.indarto@dans.knaw.nl>"]
+title = "FAIR Guidance API Service"
 readme = "README.md"
-package-mode = false
-
-
-[tool.poetry.dependencies]
-python = "^3.11"
-fastapi = "^0.111.0"
-uvicorn = "^0.30.0"
-sqlalchemy = "^2.0.31"
-psycopg2-binary = "^2.9.9"
-dynaconf = "^3.2.4"
-alembic = "^1.13.1"
-pydantic = "^2.8.2"
-pytest = "^8.2.0"
-httpx = "^0.27.0"
-
-[build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+requires-python = ">=3.12.8"
+dependencies = [
+    "alembic>=1.16.5",
+    "dynaconf>=3.2.11",
+    "elasticsearch>=8.15.0,<9.0.0",
+    "fastapi>=0.116.1",
+    "httpx>=0.28.1",
+    "psycopg2-binary>=2.9.10",
+    "pydantic>=2.11.9",
+    "pytest>=8.4.2",
+    "python-multipart>=0.0.20",
+    "sqlalchemy>=2.0.43",
+    "tomli>=2.2.1",
+    "uvicorn>=0.35.0",
+]

@@ -1,0 +1,18 @@
+{
+    "mappings": {
+        "properties": {
+            "lodgde": {"type": "text"},
+            "labelguidanceelement": {"type": "text"},
+            "descguidanceelement": {"type": "text"},
+            "bodyguidanceelement": {"type": "text"},
+            "actor": {"type": "keyword"},
+            "criterion": {"type": "keyword"},
+            "domain": {"type": "keyword"},
+            "focus": {"type": "keyword"},
+            "motivation": {"type": "keyword"},
+            "test": {"type": "keyword"},
+            "type": {"type": "keyword"},
+            "source": {"type": "keyword"}
+        }
+    }
+}

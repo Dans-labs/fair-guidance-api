@@ -64,7 +64,7 @@ poetry run alembic upgrade head
 
 ### **3.3 Start the Server**
 ```bash
-poetry run uvicorn app.main:app --reload
+poetry run uvicorn src.main:src --reload
 ```
 
 Server will be running at:  
